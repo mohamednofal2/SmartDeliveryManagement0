@@ -2,16 +2,9 @@
 
 C# Console Application for **OOP 02 – Smart Delivery Management System**.
 
-## Open in Visual Studio
-1. Extract the ZIP file.
-2. Open the `SmartDeliveryManagement` folder.
-3. Double-click `SmartDeliveryManagement.csproj` (or use **File → Open → Project/Solution** in Visual Studio).
-4. Build with **Build → Build Solution**.
-5. Run with **Ctrl + F5**.
 
-The project targets **.NET 8**. Install the .NET 8 SDK / Visual Studio .NET desktop development workload if Visual Studio asks for it.
 
-## Assignment 02 checklist
+
 - `DeliveryAddress` remains a `struct`.
 - `Shipment` is a base `class` with validated properties, overloaded constructors, `EstimatedCost`, `UpdateDeliveryFee()`, and `PrintShipment()`.
 - `StandardShipment`, `ExpressShipment`, and `InternationalShipment` inherit from `Shipment`.
